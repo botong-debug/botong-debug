@@ -38,7 +38,7 @@ Code | Security | Creation
 I'm <strong>Chen Botong</strong>, a 19-year-old freshman from China pursuing a Bachelor's degree in Computer Science (Computer Network &amp; Security) at Universiti Teknologi Malaysia (UTM).
 </p>
 
-- 🎓 **Program**: Computer Science (Computer Network & Security), UTM — SECRH track
+- 🎓 **Program**: Computer Science (Computer Network & Security), UTM — SECRH
 - 🔐 **Interests**: Programming, Web Development, Network Security
 - 🎨 **Hobbies**: Listening to music, gaming
 - 🎯 **Career Goal**: Grow into a professional cybersecurity engineer
