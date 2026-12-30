@@ -2,21 +2,9 @@
 
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=circle&color=0:001eff,50:7b2cbf,100:ff0080&height=150&section=header&text=CHEN+BOTONG&fontSize=32&fontColor=ffffff&fontAlignY=40" alt="header" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1500&repeat=true&width=900&color=00D4FF&vCenter=true&lines=Hello,+I'm+CHEN+BOTONG+👋;Computer+Network+%26+Security+Student+|+UTM+Undergraduate;Code+|+Security+|+Creation" alt="Typing Banner">
 </p>
 
-
-<h3 align="center">
-  <span style="background: linear-gradient(90deg, #00d4ff, #7b2cbf); -webkit-background-clip: text; color: transparent;">
-    Computer Network & Security Student | UTM Undergraduate
-  </span>
-</h3>
-
-<h4 align="center">
-  <code style="color:#00d4ff;">Code</code>
-  <code style="color:#7b2cbf;">Security</code>
-  <code style="color:#ff6ec7;">Creation</code>
-</h4>
 
 </div>
   </a>
