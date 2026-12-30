@@ -32,9 +32,9 @@
 
 ---
 
+<h3 align="center">🧑‍💻 About Me</h3>
 <p align="center">
-  <h3>🧑‍💻 About Me</h3>
-  <hr width="400" />
+  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="550" />
 </p>
 
 <p align="center">
@@ -44,14 +44,56 @@ I'm Chen Botong, a 19-year-old freshman from China pursuing a Bachelor's degree 
 <br>
 
 <div align="center">
-  <pre>
-🎓 Program   │ Computer Science (Computer Network & Security), UTM — SECRH
-🔐 Interests │ Programming, Web Development, Network Security
-🎮 Hobbies   │ Listening to music, gaming
-🎯 Goal      │ Grow into a professional cybersecurity engineer
-🌐 Languages │ Chinese (native), English (IELTS 5.5), German (B1)
-  </pre>
+  <table>
+    <tr>
+      <td align="right" width="200">
+        <b>🎓 Program</b>
+      </td>
+      <td align="left">
+        Computer Science (Computer Network & Security), UTM — SECRH
+      </td>
+    </tr>
+    <tr>
+      <td align="right">
+        <b>🔐 Interests</b>
+      </td>
+      <td align="left">
+        Programming, Web Development, Network Security
+      </td>
+    </tr>
+    <tr>
+      <td align="right">
+        <b>🎮 Hobbies</b>
+      </td>
+      <td align="left">
+        Listening to music, gaming
+      </td>
+    </tr>
+    <tr>
+      <td align="right">
+        <b>🎯 Career Goal</b>
+      </td>
+      <td align="left">
+        Grow into a professional cybersecurity engineer
+      </td>
+    </tr>
+    <tr>
+      <td align="right">
+        <b>🌐 Languages</b>
+      </td>
+      <td align="left">
+        Chinese (native), English (IELTS 5.5), German (B1)
+      </td>
+    </tr>
+  </table>
 </div>
+
+<br>
+<p align="center">
+  <img src="https://img.shields.io/badge/-Cybersecurity-000000?style=for-the-badge&logo=hackthebox&logoColor=green" alt="cyber">
+  <img src="https://img.shields.io/badge/-Web%20Dev-222222?style=for-the-badge&logo=html5&logoColor=orange" alt="web">
+  <img src="https://img.shields.io/badge/-Coding-111111?style=for-the-badge&logo=python&logoColor=blue" alt="code">
+</p>
 
 
 ## 🛠️ Technical Skills
