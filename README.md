@@ -32,19 +32,41 @@
 
 ---
 
-## 🧑‍💻 About Me
-
-<p align="justify">
-I'm <strong>Chen Botong</strong>, a 19-year-old freshman from China pursuing a Bachelor's degree in Computer Science (Computer Network &amp; Security) at Universiti Teknologi Malaysia (UTM).
+<p align="center">
+  <h3>🧑‍💻 About Me</h3>
 </p>
 
-- 🎓 **Program**: Computer Science (Computer Network & Security), UTM — SECRH
-- 🔐 **Interests**: Programming, Web Development, Network Security
-- 🎨 **Hobbies**: Listening to music, gaming
-- 🎯 **Career Goal**: Grow into a professional cybersecurity engineer
-- 🌏 **Languages**: Chinese (native), English (IELTS 5.5), German (B1)
+<p align="center">
+I'm Chen Botong, a 19-year-old freshman from China pursuing a Bachelor's degree in Computer Science (Computer Network & Security) at Universiti Teknologi Malaysia (UTM).
+</p>
 
----
+<br>
+
+<div align="center">
+  <table>
+    <tr>
+      <td>🎓 Program</td>
+      <td>Computer Science (Computer Network & Security), UTM — SECRH</td>
+    </tr>
+    <tr>
+      <td>🔐 Interests</td>
+      <td>Programming, Web Development, Network Security</td>
+    </tr>
+    <tr>
+      <td>🎮 Hobbies</td>
+      <td>Listening to music, gaming</td>
+    </tr>
+    <tr>
+      <td>🎯 Career Goal</td>
+      <td>Grow into a professional cybersecurity engineer</td>
+    </tr>
+    <tr>
+      <td>🌐 Languages</td>
+      <td>Chinese (native), English (IELTS 5.5), German (B1)</td>
+    </tr>
+  </table>
+</div>
+
 
 ## 🛠️ Technical Skills
 
