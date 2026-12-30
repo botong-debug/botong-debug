@@ -1,14 +1,17 @@
 ## Hi there 👋
 
 
- <h1 align="center">
-Hello, I'm CHEN BOTONG 👋
-<br>
-Computer Network & Security Student | UTM Undergraduate
-</p>
-Code | Security | Creation
-</h1>
-
+<div align="center">
+  <h1>
+    <span style="background: linear-gradient(90deg, #00d4ff, #7b2cbf);
+    -webkit-background-clip: text;
+    color: transparent;">
+      Hello, I'm CHEN BOTONG 👋
+    </span>
+  </h1>
+  <h3>Computer Network & Security Student | UTM Undergraduate</h3>
+  <h3>Code | Security | Creation</h3>
+</div>
   </a>
 </p>
 
