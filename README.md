@@ -1,9 +1,18 @@
 ## Hi there 👋
 
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1500&repeat=true&width=900&color=00D4FF&vCenter=true&lines=Hello,+I'm+CHEN+BOTONG+👋;Computer+Network+%26+Security+Student+|+UTM+Undergraduate;Code+|+Security+|+Creation" alt="Typing Banner">
-</p>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&pause=1000&width=700&lines=Hello%2C+I'm+CHEN+BOTONG;Computer+Network+%26+Security+Student;UTM+Undergraduate;Code+%7C+Security+%7C+Creation" alt="Typing SVG">
+</div>
+
+<br>
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=USERNAME&color=00bfbf&style=for-the-badge" alt="profile visits">
+  <img src="https://img.shields.io/github/followers/USERNAME?style=for-the-badge&logo=github" alt="followers">
+  <a href="你的linkedin链接">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+</div>
 
 
 </div>
