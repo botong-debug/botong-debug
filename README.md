@@ -62,14 +62,11 @@ I'm <strong>Chen Botong</strong>, a 19-year-old freshman from China pursuing a B
 
 ---
 
-## 📂 Featured Projects
-
-- 🔒 **Network Security Lab Practice** — Simple network packet analysis practice using Python.
-  `Status: In Progress`
+## 📂 Projects
 - 💻 **C++ Fundamental Programming Exercises** — Basic algorithm and logical problem-solving codes.
-  `Status: Completed`
+
 - 🌐 [**professional-development-portfolio**](https://github.com/botong-debug/professional-development-portfolio) — Personal development portfolio.
-  `Status: In Progress`
+
 
 ---
 
