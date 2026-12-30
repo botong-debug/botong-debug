@@ -1,102 +1,47 @@
-## Hi there 👋
-
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e17,50:1b1464,100:00b4d8&height=210&section=header&text=CHEN%20BOTONG&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=NETWORK%20%26%20SECURITY%20%E2%80%A2%20UTM%20UNDERGRADUATE&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Header Banner" />
+</div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&pause=1000&width=700&lines=Hello%2C+I'm+CHEN+BOTONG;Computer+Network+%26+Security+Student;UTM+Undergraduate;Code+%7C+Security+%7C+Creation" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1000&color=00F0FF&center=true&vCenter=true&width=720&lines=%3E+INITIALIZING_PROFILE+%2F%2F+CHEN+BOTONG;%3E+CS+(COMPUTER+NETWORK+%26+SECURITY)+%40+UTM;%3E+CODE+%7C+DEFENSE+%7C+FUTURE+SYSTEMS;%3E+BUILDING+TOWARD+CYBERSECURITY+ENGINEERING" alt="Typing SVG" />
 </div>
-
-
-
-
-</div>
-  </a>
-</p>
-
-
-</h1>
 
 <p align="center">
   <a href="https://github.com/botong-debug">
-    <img src="https://komarev.com/ghpvc/?username=botong-debug&label=Profile%20Visits&color=2ec7c9&style=for-the-badge" alt="Profile visits">
+    <img src="https://komarev.com/ghpvc/?username=botong-debug&label=NODE%20VISITS&color=00b4d8&style=for-the-badge" alt="Profile visits" />
   </a>
   <a href="https://github.com/botong-debug?tab=followers">
-    <img src="https://img.shields.io/github/followers/botong-debug?label=Followers&style=for-the-badge&logo=github" alt="Followers">
+    <img src="https://img.shields.io/github/followers/botong-debug?label=FOLLOWERS&style=for-the-badge&logo=github&color=6c63ff&labelColor=0d1117" alt="Followers" />
   </a>
   <a href="https://github.com/botong-debug?tab=repositories">
-    <img src="https://img.shields.io/github/repo-size/botong-debug?style=for-the-badge&logo=github&label=Repo+Size" alt="Repository size">
+    <img src="https://img.shields.io/github/stars/botong-debug?affiliations=OWNER&label=STARS&style=for-the-badge&logo=github&color=00b4d8&labelColor=0d1117" alt="GitHub Stars" />
   </a>
   <a href="https://www.linkedin.com/in/botong-chen-691852445">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" />
   </a>
 </p>
 
 ---
 
-## 🧑‍💻 About Me
+## `01 //` SYSTEM PROFILE
 
-<p align="justify">
-I'm <strong>Chen Botong</strong>, a 19-year-old freshman from China pursuing a Bachelor's degree in Computer Science (Computer Network &amp; Security) at Universiti Teknologi Malaysia (UTM).
-</p>
+Hi, I'm **Chen Botong** — a 19-year-old freshman from China majoring in **Computer Science (Computer Network & Security)** at **Universiti Teknologi Malaysia (UTM)**. I'm passionate about building clean software, understanding how modern networks operate, and engineering resilient cybersecurity solutions.
 
-- 🎓 **Program**: Computer Science (Computer Network & Security), UTM — SECRH
-- 🔐 **Interests**: Programming, Web Development, Network Security
-- 🎨 **Hobbies**: Listening to music, gaming
-- 🎯 **Career Goal**: Grow into a professional cybersecurity engineer
-- 🌏 **Languages**: Chinese (native), English (IELTS 5.5), German (B1)
+```yaml
+# profile.config.yaml
+identity:
+  name: "Chen Botong"
+  age: 19
+  origin: "China"
+  institution: "Universiti Teknologi Malaysia (UTM)"
+  program: "B.Sc. Computer Science (Computer Network & Security) — SECRH"
 
----
+directives:
+  interests: ["Programming", "Web Development", "Network Security"]
+  career_goal: "Grow into a professional Cybersecurity Engineer"
+  off_duty: ["Listening to Music", "Gaming"]
 
-## 🛠️ Technical Skills
-
-<p align="center">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=botong-debug&hide_border=true" alt="GitHub streak stats">
-</p>
-
-
-
----
-
-## 📂 Projects
-- 💻 **C++ Fundamental Programming Exercises** — Basic algorithm and logical problem-solving codes.
-
-- 🌐 [**professional-development-portfolio**](https://github.com/botong-debug/professional-development-portfolio) — Personal development portfolio.
-
-
----
-
-## 🏆 Milestones & Objectives
-
-- ✅ Build a solid foundation in C++ and Python
-- ⏳ Explore network protocols and cybersecurity fundamentals
-- ⏳ Develop independent security-focused projects
-- ⏳ Work toward industry-recognized cybersecurity certifications
-
----
-
-## 📬 Contact
-
-<p align="center">
-  <a href="https://github.com/botong-debug">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="https://www.linkedin.com/in/botong-chen-691852445">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer" alt="Footer divider">
-</p>
+languages:
+  - "Chinese  — Native"
+  - "English  — IELTS 5.5"
+  - "German   — B1"
