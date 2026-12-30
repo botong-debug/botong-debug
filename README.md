@@ -66,9 +66,7 @@ I'm <strong>Chen Botong</strong>, a 19-year-old freshman from China pursuing a B
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=botong-debug&hide_border=true" alt="GitHub streak stats">
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=botong-debug&layout=compact&hide_border=true" alt="Top languages">
-</p>
+
 
 ---
 
