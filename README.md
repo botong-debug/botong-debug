@@ -2,7 +2,7 @@
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1200&repeat=true&width=750&color=00d4ff&lines=Hello,+I'm+CHEN+BOTONG+👋;Computer+Network+%26+Security+Student;UTM+Undergraduate;Code+%7C+Security+%7C+Creation" >
+  <img src="font=Fira+Code&size=28&pause=1200&repeat=true&width=750&color=00d4ff&lines=Hello,+I'm+CHEN+BOTONG+👋;Computer+Network+%26+Security+Student;UTM+Undergraduate;Code+%7C+Security+%7C+Creation" >
 </p>
 
 <p align="center">
