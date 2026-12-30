@@ -2,12 +2,9 @@
 
 
 <p align="center">
-  <img src="font=Fira+Code&size=28&pause=1200&repeat=true&width=750&color=00d4ff&lines=Hello,+I'm+CHEN+BOTONG+👋;Computer+Network+%26+Security+Student;UTM+Undergraduate;Code+%7C+Security+%7C+Creation" >
+  <img src="https://capsule-render.vercel.app/api?type=circle&color=0:001eff,50:7b2cbf,100:ff0080&height=150&section=header&text=CHEN+BOTONG&fontSize=32&fontColor=ffffff&fontAlignY=40" alt="header" />
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,100:7b2cbf&height=130&section=header&text=CHEN+BOTONG&fontSize=40&fontColor=ffffff&fontAlignY=35" alt="header" />
-</p>
 
 <h3 align="center">
   <span style="background: linear-gradient(90deg, #00d4ff, #7b2cbf); -webkit-background-clip: text; color: transparent;">
