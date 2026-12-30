@@ -1,16 +1,26 @@
 ## Hi there 👋
 
 
-<div align="center">
-  <h1>
-    <span style="background: linear-gradient(90deg, #00d4ff, #7b2cbf);
-    -webkit-background-clip: text;
-    color: transparent;">
-      Hello, I'm CHEN BOTONG 👋
-    </span>
-  </h1>
-  <h3>Computer Network & Security Student | UTM Undergraduate</h3>
-  <h3>Code | Security | Creation</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1200&repeat=true&width=750&color=00d4ff&lines=Hello,+I'm+CHEN+BOTONG+👋;Computer+Network+%26+Security+Student;UTM+Undergraduate;Code+%7C+Security+%7C+Creation" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,100:7b2cbf&height=130&section=header&text=CHEN+BOTONG&fontSize=40&fontColor=ffffff&fontAlignY=35" alt="header" />
+</p>
+
+<h3 align="center">
+  <span style="background: linear-gradient(90deg, #00d4ff, #7b2cbf); -webkit-background-clip: text; color: transparent;">
+    Computer Network & Security Student | UTM Undergraduate
+  </span>
+</h3>
+
+<h4 align="center">
+  <code style="color:#00d4ff;">Code</code>
+  <code style="color:#7b2cbf;">Security</code>
+  <code style="color:#ff6ec7;">Creation</code>
+</h4>
+
 </div>
   </a>
 </p>
