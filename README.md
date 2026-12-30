@@ -1,7 +1,11 @@
 ## Hi there 👋
 
 <h1 align="center">
- <img src="https://readme-typing-svg.demolab.com/?lines=Hello,+I'm+CHEN+BOTONG+👋;Computer+Network+%26+Security+Student;UTM+Undergraduate;Code+%7C+Security+%7C+Creation&font=Fira+Code&center=true&width=580&height=55" alt="Typing introduction">
+ <p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com/?lines=Hello,+I'm+CHEN+BOTONG+👋;Computer+Network+%26+Security+Student;UTM+Undergraduate;Code+%7C+Security+%7C+Creation&font=Fira%20Code&center=true&width=580&height=55" alt="Typing introduction">
+  </a>
+</p>
 
 
 </h1>
