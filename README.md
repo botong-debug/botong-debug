@@ -121,12 +121,12 @@ I'm Chen Botong, a 19-year-old freshman from China pursuing a Bachelor's degree 
 
 ## 📂 Featured Projects
 
-- 🌐 [**professional-development-portfolio**](https://github.com/botong-debug/professional-development-portfolio) — Personal development portfolio.
-- 🌐 [Lab Activity: PC Assembly](https://github.com/botong-debug/professional-development-portfolio/blob/main/Computerassembly.md) — PC assembly lab activity.
-- 🌐 [Assignment 1: AI Video on Visit to NALI 2026](https://github.com/botong-debug/professional-development-portfolio/blob/main/Assignment1.md) — AI video on the visit to NALI 2026.
-- 🌐 [Assignment 2: Poster on Industry Talk](https://github.com/botong-debug/professional-development-portfolio/blob/main/Assignment2.md) — Poster for the industry talk.
-- 🌐 [Assignment 3: Report on Industry Talk](https://github.com/botong-debug/professional-development-portfolio/blob/main/Assignment3.md) — Report for the industry talk.
-- 🌐 [Assignment 4: Newsletter on Industry Talk](https://github.com/botong-debug/professional-development-portfolio/blob/main/Assignment4.md) — Newsletter for the industry talk.
+- 🌐 [**professional-development-portfolio**](https://github.com/botong-debug/professional-development-portfolio)
+- 🌐 [Lab Activity: PC Assembly](https://github.com/botong-debug/professional-development-portfolio/blob/main/Computerassembly.md) 
+- 🌐 [Assignment 1: AI Video on Visit to NALI 2026](https://github.com/botong-debug/professional-development-portfolio/blob/main/Assignment1.md) 
+- 🌐 [Assignment 2: Poster on Industry Talk](https://github.com/botong-debug/professional-development-portfolio/blob/main/Assignment2.md) 
+- 🌐 [Assignment 3: Report on Industry Talk](https://github.com/botong-debug/professional-development-portfolio/blob/main/Assignment3.md) 
+- 🌐 [Assignment 4: Newsletter on Industry Talk](https://github.com/botong-debug/professional-development-portfolio/blob/main/Assignment4.md) 
 
 
 ---
