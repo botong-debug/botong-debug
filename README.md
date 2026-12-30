@@ -6,7 +6,7 @@ Hello, I'm CHEN BOTONG 👋
 <br>
 Computer Network & Security Student | UTM Undergraduate
 <br>
-  <img width="100" height="1792" alt="e136fc39c8e24bcce095591a1cee3670" src="https://github.com/user-attachments/assets/0abb1715-7556-4e38-9ed5-a14ab1ab4d75" />
+  <img width="100" height="100" alt="e136fc39c8e24bcce095591a1cee3670" src="https://github.com/user-attachments/assets/0abb1715-7556-4e38-9ed5-a14ab1ab4d75" />
 Code | Security | Creation
 </h1>
 
