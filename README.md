@@ -119,30 +119,13 @@ I'm Chen Botong, a 19-year-old freshman from China pursuing a Bachelor's degree 
 
 ---
 
-## 📂 Projects
+## 📂 Featured Projects
 - 💻 **C++ Fundamental Programming Exercises** — Basic algorithm and logical problem-solving codes.
 
 - 🌐 [**professional-development-portfolio**](https://github.com/botong-debug/professional-development-portfolio) — Personal development portfolio.
 
 
 ---
-<h3 align="center">📌 Milestones</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="500" />
-</p>
-
-- ✅ **Current**: Build a solid foundation for network and security knowledge
-- 🔜 **Short-term**: Master scripting skills and finish security lab exercises
-- 📅 **Mid-term**: Earn cybersecurity certifications and develop demo projects
-- 🚀 **Long-term**: Step into a professional cybersecurity engineer
-
-<br>
-<p align="center">
-  <img src="https://img.shields.io/badge/Current-Foundation-0099cc?style=for-the-badge" alt="current">
-  <img src="https://img.shields.io/badge/Short--Term-Labs-22bb22?style=for-the-badge" alt="short">
-  <img src="https://img.shields.io/badge/Mid--Term-Cert%20%26%20Projects-ffaa00?style=for-the-badge" alt="mid">
-  <img src="https://img.shields.io/badge/Long--Term-Cyber%20Engineer-ff4444?style=for-the-badge" alt="long">
-</p>
 
 ## 🏆 Milestones & Objectives
 
