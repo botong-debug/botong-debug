@@ -189,11 +189,19 @@
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <div align="center">
+<h2 align="center">📊 GitHub Statistics</h2>
 
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=botong-debug&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+<div align="center">
 
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=botong-debug&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="170"
+    src="https://github-stats-extended.vercel.app/api?username=botong-debug&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+    alt="GitHub Stats" />
 
+  <img height="170"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=botong-debug&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Top Languages" />
+
+</div>
   <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=botong-debug&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
