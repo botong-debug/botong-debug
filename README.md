@@ -186,7 +186,7 @@
 
 <!-- ==================== GITHUB STATISTICS ==================== -->
 
-<h2 align="center">📊 GitHub Statistics</h2>
+
 
 <div align="center">
 <h2 align="center">📊 GitHub Statistics</h2>
